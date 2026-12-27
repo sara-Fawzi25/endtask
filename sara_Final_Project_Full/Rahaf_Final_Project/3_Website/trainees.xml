@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Trainee data from trainee.csv -->
+<trainees>
+  <trainee>
+    <firstname>Gafar</firstname>
+    <surname>Shamoon</surname>
+    <dateofbirth>1998-03-23</dateofbirth>
+    <telephone>0966 50 011 2345</telephone>
+    <email>gafar.shamoon@cmail.sa</email>
+    <course>Java programming</course>
+    <enrolldate>2015-01-21</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Kamal</firstname>
+    <surname>Totah</surname>
+    <dateofbirth>1997-02-01</dateofbirth>
+    <telephone>0966 53 012 2539</telephone>
+    <email>kamal.totah@cmail.sa</email>
+    <course>Java programming</course>
+    <enrolldate>2015-01-21</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Zahra</firstname>
+    <surname>Fakhoury</surname>
+    <dateofbirth>1997-06-03</dateofbirth>
+    <telephone>0966 11 011 7834</telephone>
+    <email>zahra.fakhoury@cmail.sa</email>
+    <course>Java programming</course>
+    <enrolldate>2015-01-21</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Bayan</firstname>
+    <surname>Maalouf</surname>
+    <dateofbirth>1997-07-07</dateofbirth>
+    <telephone>0966 12 011 2345</telephone>
+    <email>bayn.maaloof@cmail.sa</email>
+    <course>Java programming</course>
+    <enrolldate>2015-01-24</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Nadia</firstname>
+    <surname>Nazari</surname>
+    <dateofbirth>1998-05-03</dateofbirth>
+    <telephone>0966 16 011 2345</telephone>
+    <email>nadia.nazari@cmail.sa</email>
+    <course>Java programming</course>
+    <enrolldate>2015-01-21</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Saad</firstname>
+    <surname>Mifsud</surname>
+    <dateofbirth>1997-11-30</dateofbirth>
+    <telephone>0966 58 013 2345</telephone>
+    <email>saad.mifsud@cmail.sa</email>
+    <course>Java programming</course>
+    <enrolldate>2015-01-25</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Betul</firstname>
+    <surname>Dagher</surname>
+    <dateofbirth>1993-08-24</dateofbirth>
+    <telephone>0966 59 011 8133</telephone>
+    <email>betul.dagher@cmail.sa</email>
+    <course>Java programming</course>
+    <enrolldate>2015-01-21</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Nura</firstname>
+    <surname>Nassar</surname>
+    <dateofbirth>1996-10-29</dateofbirth>
+    <telephone>0966 51 016 4289</telephone>
+    <email>nura.nassar@cmail.sa</email>
+    <course>Java programming</course>
+    <enrolldate>2015-01-21</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Abdul</firstname>
+    <surname>Haddad</surname>
+    <dateofbirth>1996-07-15</dateofbirth>
+    <telephone>0966 52 018 5513</telephone>
+    <email>abdul.haddad@cmail.sa</email>
+    <course>Java programming</course>
+    <enrolldate>2015-01-21</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Faizah</firstname>
+    <surname>Basara</surname>
+    <dateofbirth>1997-06-18</dateofbirth>
+    <telephone>0966 59 011 8253</telephone>
+    <email>faizah.basara@cmail.sa</email>
+    <course>Database Theory</course>
+    <enrolldate>2015-07-25</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Kamal</firstname>
+    <surname>Totah</surname>
+    <dateofbirth>1997-02-01</dateofbirth>
+    <telephone>0966 53 012 2539</telephone>
+    <email>kamal.totah@cmail.sa</email>
+    <course>Database Theory</course>
+    <enrolldate>2015-07-23</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Zahra</firstname>
+    <surname>Fakhoury</surname>
+    <dateofbirth>1997-06-03</dateofbirth>
+    <telephone>0966 11 011 7834</telephone>
+    <email>zahra.fakhoury@cmail.sa</email>
+    <course>Presentation Skills</course>
+    <enrolldate>2015-08-24</enrolldate>
+    <coursecode>BUS123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Bayan</firstname>
+    <surname>Maalouf</surname>
+    <dateofbirth>1997-07-07</dateofbirth>
+    <telephone>0966 12 011 2345</telephone>
+    <email>bayn.maaloof@cmail.sa</email>
+    <course>Website design</course>
+    <enrolldate>2015-04-22</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Nadia</firstname>
+    <surname>Nazari</surname>
+    <dateofbirth>1998-05-03</dateofbirth>
+    <telephone>0966 16 011 2345</telephone>
+    <email>nadia.nazari@cmail.sa</email>
+    <course>Database Theory</course>
+    <enrolldate>2015-07-23</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Saad</firstname>
+    <surname>Mifsud</surname>
+    <dateofbirth>1997-11-30</dateofbirth>
+    <telephone>0966 58 013 2345</telephone>
+    <email>saad.mifsud@cmail.sa</email>
+    <course>Website design</course>
+    <enrolldate>2015-04-25</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Betul</firstname>
+    <surname>Dagher</surname>
+    <dateofbirth>1993-08-24</dateofbirth>
+    <telephone>0966 59 011 8133</telephone>
+    <email>betul.dagher@cmail.sa</email>
+    <course>Website design</course>
+    <enrolldate>2015-04-22</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Nura</firstname>
+    <surname>Nassar</surname>
+    <dateofbirth>1996-10-29</dateofbirth>
+    <telephone>0966 51 016 4289</telephone>
+    <email>nura.nassar@cmail.sa</email>
+    <course>Database Theory</course>
+    <enrolldate>2015-07-23</enrolldate>
+    <coursecode>SD123</coursecode>
+  </trainee>
+  <trainee>
+    <firstname>Abdul</firstname>
+    <surname>Haddad</surname>
+    <dateofbirth>1996-07-15</dateofbirth>
+    <telephone>0966 52 018 5513</telephone>
+    <email>abdul.haddad@cmail.sa</email>
+    <course>Presentation Skills</course>
+    <enrolldate>2015-08-24</enrolldate>
+    <coursecode>BUS123</coursecode>
+  </trainee>
+</trainees>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<!-- Student: Rahaf   ID: MD252031 -->
+<!-- Course Page: course details (from course.csv) and the Trainee Form -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AOU | Course Details</title>
+  <link rel="icon" href="images/logo.svg">
+  <!-- Link to the CSS file (colours and layout) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header: logo and centre name -->
+  <header>
+    <img src="images/logo.svg" alt="AOU logo" width="60" height="60">
+    <h1>AOU</h1>
+  </header>
+
+  <!-- Main menu -->
+  <nav aria-label="Main menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#courses">Courses</a></li>
+      <li><a href="#form">Trainee Form</a></li>
+      <li><a href="trainees.php">List / Delete Trainees</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ===== Business course ===== -->
+    <section class="box" id="BUS123">
+      <h2>Business</h2>
+      <div class="details">
+        <img src="images/BUS123.svg" alt="">
+        <table>
+          <caption>Course Details</caption>
+          <tbody>
+            <tr><th scope="row">Course code</th><td>BUS123</td></tr>
+            <tr><th scope="row">Level</th><td>Associate Diploma</td></tr>
+            <tr><th scope="row">Tutor</th><td>G. Abadi</td></tr>
+            <tr><th scope="row">Duration</th><td>12 months</td></tr>
+            <tr><th scope="row">Start date</th><td>1 Sep 2014</td></tr>
+            <tr><th scope="row">End date</th><td>31 Aug 2015</td></tr>
+            <tr><th scope="row">Modules</th><td>Presentation Skills</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== Engineering course ===== -->
+    <section class="box" id="ENG123">
+      <h2>Engineering</h2>
+      <div class="details">
+        <img src="images/ENG123.svg" alt="">
+        <table>
+          <caption>Course Details</caption>
+          <tbody>
+            <tr><th scope="row">Course code</th><td>ENG123</td></tr>
+            <tr><th scope="row">Level</th><td>Diploma</td></tr>
+            <tr><th scope="row">Tutor</th><td>Y. Kalb</td></tr>
+            <tr><th scope="row">Duration</th><td>24 months</td></tr>
+            <tr><th scope="row">Start date</th><td>1 Sep 2015</td></tr>
+            <tr><th scope="row">End date</th><td>31 Aug 2017</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== Software Development course ===== -->
+    <section class="box" id="SD123">
+      <h2>Software Development</h2>
+      <div class="details">
+        <img src="images/SD123.svg" alt="">
+        <table>
+          <caption>Course Details</caption>
+          <tbody>
+            <tr><th scope="row">Course code</th><td>SD123</td></tr>
+            <tr><th scope="row">Level</th><td>Diploma</td></tr>
+            <tr><th scope="row">Tutor</th><td>M. Baz</td></tr>
+            <tr><th scope="row">Duration</th><td>24 months</td></tr>
+            <tr><th scope="row">Start date</th><td>1 Sep 2015</td></tr>
+            <tr><th scope="row">End date</th><td>31 Aug 2017</td></tr>
+            <tr><th scope="row">Modules</th><td>Database Theory, Java programming, Website design</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== Trainee Form ===== -->
+    <!-- required = the field cannot be empty -->
+    <!-- action="save.php" sends the data to save.php, which saves it in MySQL -->
+    <section class="box" id="form">
+      <h2>Trainee Form</h2>
+      <p id="sent" class="sent">Thank you. Your data has been saved.</p>
+      <p id="error" class="sent error">Your data was not saved. Please check the form and try again.</p>
+      <form class="form-grid" action="save.php" method="post">
+        <div>
+          <label for="firstname">Firstname</label>
+          <input type="text" id="firstname" name="firstname" required>
+        </div>
+        <div>
+          <label for="surname">Surname</label>
+          <input type="text" id="surname" name="surname" required>
+        </div>
+        <!-- type="date" opens a calendar -->
+        <div>
+          <label for="birth">Date of Birth</label>
+          <input type="date" id="birth" name="birth" min="1900-01-01" max="2026-12-31" required>
+        </div>
+        <!-- pattern = 10 to 14 digits, spaces allowed -->
+        <div>
+          <label for="phone">Telephone number</label>
+          <input type="tel" id="phone" name="phone" pattern="([0-9] *){10,14}" placeholder="0966 50 000 0000" title="10 to 14 digits, spaces allowed" required>
+        </div>
+        <!-- type="email" checks for @ -->
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        </div>
+        <!-- datalist = suggestions while typing -->
+        <div>
+          <label for="course">Course</label>
+          <input type="text" id="course" name="course" list="courselist" placeholder="Java programming" required>
+          <datalist id="courselist">
+            <option value="Java programming">
+            <option value="Database Theory">
+            <option value="Website design">
+            <option value="Presentation Skills">
+          </datalist>
+        </div>
+        <div>
+          <label for="enroll">Enroll date</label>
+          <input type="date" id="enroll" name="enroll" required>
+        </div>
+        <div>
+          <label for="code">Course Code</label>
+          <select id="code" name="code" required>
+            <option value="">Choose a code</option>
+            <option>SD123</option>
+            <option>BUS123</option>
+            <option>ENG123</option>
+          </select>
+        </div>
+        <div>
+          <button type="submit" class="button main-button">Send</button>
+          <button type="reset" class="button">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Link back to the Home Page -->
+    <p class="back"><a class="button main-button" href="index.html">Back to Home</a></p>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>Contact us: <a href="mailto:Aou@gmail.sa">Aou@gmail.sa</a></p>
+    <!-- Social media links: change each href to your own account -->
+    <!-- WhatsApp format: https://wa.me/9665XXXXXXXX -->
+    <ul class="social">
+      <li><a href="https://x.com/" target="_blank" rel="noopener">Twitter</a></li>
+      <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+      <li><a href="https://www.whatsapp.com/" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

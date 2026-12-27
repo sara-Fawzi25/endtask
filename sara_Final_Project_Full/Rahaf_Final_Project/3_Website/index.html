@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- Student: Rahaf   ID: MD252031 -->
+<!-- Home Page: the Level 2 course and all courses -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AOU | Home</title>
+  <link rel="icon" href="images/logo.svg">
+  <!-- Link to the CSS file (colours and layout) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header: logo and centre name -->
+  <header>
+    <img src="images/logo.svg" alt="AOU logo" width="60" height="60">
+    <h1>AOU</h1>
+  </header>
+
+  <!-- Main menu -->
+  <nav aria-label="Main menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#faqs">FAQs</a></li>
+      <li><a href="index.html#enquiry">Enquiry Form</a></li>
+      <li><a href="course.html#form">Trainee Form</a></li>
+      <li><a href="trainees.php">List / Delete Trainees</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- 3. Banner image -->
+    <section class="hero">
+      <img src="images/banner.png" alt="Program code on a screen beside a keyboard">
+    </section>
+
+    <!-- 4. Course cards: image, name, duration and View Details button -->
+    <section id="courses">
+      <h2>All Courses</h2>
+      <div class="cards">
+        <article class="card course-card">
+          <img src="images/BUS123.svg" alt="">
+          <h3>Business</h3>
+          <p>Associate Diploma - 12 months</p>
+          <a class="button" href="course.html#BUS123">View Details</a>
+        </article>
+        <article class="card course-card">
+          <img src="images/ENG123.svg" alt="">
+          <h3>Engineering</h3>
+          <p>Diploma - 24 months</p>
+          <a class="button" href="course.html#ENG123">View Details</a>
+        </article>
+        <article class="card course-card">
+          <img src="images/SD123.svg" alt="">
+          <h3>Software Development</h3>
+          <p>Diploma - 24 months</p>
+          <a class="button" href="course.html#SD123">View Details</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. FAQs: common questions and answers -->
+    <section id="faqs">
+      <h2>FAQs</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Do I need any prior qualifications?</h3>
+          <p>No. All our courses are open to beginners and no prior qualifications are needed.</p>
+        </article>
+        <article class="card">
+          <h3>How do I apply for a course?</h3>
+          <p>Open the course page, read the details, and fill in the Trainee Form at the bottom.</p>
+        </article>
+        <article class="card">
+          <h3>Who can I contact for more information?</h3>
+          <p>Use the Enquiry Form below, or email us using the address in the footer.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Enquiry form: name, email, message and Send button -->
+    <section id="enquiry" class="card">
+      <h2>Enquiry Form</h2>
+      <form class="form-grid" action="#" method="post">
+        <div>
+          <label for="eq-name">Name</label>
+          <input type="text" id="eq-name" name="name" required>
+        </div>
+        <div>
+          <label for="eq-email">Email</label>
+          <input type="email" id="eq-email" name="email" required>
+        </div>
+        <div style="grid-column: 1 / -1;">
+          <label for="eq-message">Message</label>
+          <textarea id="eq-message" name="message" rows="4" required style="width:100%; padding:9px 10px; border:1px solid #999; border-radius:4px; font:inherit; font-size:13px;"></textarea>
+        </div>
+        <div>
+          <button type="submit" class="button main-button">Send</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- 7. Footer: contact email and social media links -->
+  <footer id="contact">
+    <p>Contact us: <a href="mailto:Aou@gmail.sa">Aou@gmail.sa</a></p>
+    <!-- Social media links: change each href to your own account -->
+    <!-- WhatsApp format: https://wa.me/9665XXXXXXXX -->
+    <ul class="social">
+      <li><a href="https://x.com/" target="_blank" rel="noopener">Twitter</a></li>
+      <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+      <li><a href="https://www.whatsapp.com/" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

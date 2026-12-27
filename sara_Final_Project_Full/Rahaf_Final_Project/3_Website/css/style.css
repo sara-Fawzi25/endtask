@@ -1,0 +1,131 @@
+/* ===== CSS file: AOU theme ===== */
+
+/* Colours: change a colour here and it changes on every page */
+:root {
+  --bar: #2a1d6c;                /* header and footer */
+  --menu: #463596;               /* menu and buttons */
+  --hover: #35267a;               /* mouse over a link or button */
+  --button: #463596;             /* normal buttons */
+  --main: #463596;               /* headings and main button */
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+/* ===== Page and text ===== */
+body {
+  margin: 0;
+  font: 16px/1.5 Arial, Helvetica, sans-serif;
+  background: #f4f4f6;
+  color: #222222;
+}
+main { max-width: 1100px; margin: auto; padding: 20px; }
+h1 { font-size: 22px; margin: 0; font-weight: bold; }
+h2 { font-size: 20px; color: var(--main); }
+h3 { font-size: 16px; color: var(--main); }
+
+/* ===== Header and footer ===== */
+header, footer { background: var(--bar); color: white; }
+header { display: flex; align-items: center; gap: 12px; padding: 12px 30px; }
+header img { height: 42px; width: auto; background: white; padding: 4px 8px; border-radius: 4px; }
+footer { padding: 14px; text-align: center; font-size: 12px; line-height: 1.6; }
+footer a { color: white; }
+
+/* ===== Menu and social media links ===== */
+nav { background: var(--menu); display: flex; justify-content: space-around; padding: 10px 0; }
+nav ul, .social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  width: 100%;
+}
+nav a, .social a { display: block; padding: 14px 20px; color: white; text-decoration: none; font-size: 14px; font-weight: bold; }
+.social { gap: 10px; }
+.social a { padding: 10px 20px; background: white; color: var(--main); border-radius: 20px; }
+nav a:hover { text-decoration: underline; }
+.social a:hover { background: var(--hover); color: white; }
+
+/* ===== Banner image ===== */
+.hero { margin-bottom: 20px; }
+.hero img { width: 100%; max-height: 320px; object-fit: cover; border-radius: 6px; }
+
+/* ===== Section spacing (FAQs / Enquiry form) ===== */
+#faqs, #enquiry { margin-top: 20px; }
+
+/* ===== Cards and boxes ===== */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.card, .box {
+  background: white;
+  border-radius: 8px;
+  padding: 22px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.box { margin-bottom: 20px; }
+.card h3, .box h2 { margin-top: 0; }
+.card ul { padding-left: 20px; margin-bottom: 0; }
+.course-card { text-align: center; }
+.course-card img { width: 100%; border-radius: 5px; margin-bottom: 10px; }
+
+/* ===== Buttons ===== */
+.button {
+  display: inline-block;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background: var(--button);
+  color: white;
+  text-decoration: none;
+  font: inherit;
+  font-weight: bold;
+  font-size: 13px;
+  cursor: pointer;
+}
+.main-button { background: var(--main); color: white; }
+.button:hover { background: var(--hover); color: white; }
+.back { text-align: center; margin: 14px 0 10px; }
+
+/* ===== Tables ===== */
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+caption { text-align: left; font-weight: bold; padding-bottom: 8px; }
+th, td { border: 1px solid #ddd; padding: 9px 12px; text-align: center; }
+th { width: 45%; background: var(--menu); color: white; }
+.list th { width: auto; text-align: left; }
+.list td { text-align: left; }
+.scroll { overflow-x: auto; }
+.details { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+.details img, .details table { flex: 1 1 280px; width: 280px; border-radius: 6px; }
+.details img { height: 195px; object-fit: cover; }
+
+/* ===== Forms ===== */
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; align-items: end; }
+.form-grid label { display: block; margin-bottom: 5px; font-size: 12px; color: #444; }
+.search { display: flex; gap: 10px; }
+input, select {
+  width: 100%;
+  height: 42px;
+  padding: 9px 10px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background: white;
+  font: inherit;
+  font-size: 13px;
+}
+/* Clear outline when using the Tab key */
+a:focus-visible, .button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid var(--main);
+  outline-offset: 2px;
+}
+
+/* ===== Messages: hidden until save.php opens #sent or #error ===== */
+.sent { display: none; padding: 12px; border-radius: 4px; background: #e6f4ea; color: darkgreen; font-weight: bold; }
+.error { background: #fdecea; color: darkred; }
+.sent:target { display: block; }
+
+/* ===== Mobile: one column ===== */
+@media (max-width: 600px) {
+  .form-grid { grid-template-columns: 1fr; }
+  nav a { padding: 10px 12px; }
+}
